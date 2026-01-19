@@ -2,6 +2,8 @@ apiVersion: apps/v1
 kind: Deployment
 metadata:
   name: edge-node-red
+  annotations:
+    example.com/description: "annotation"
 spec:
   replicas: 1
   selector:
